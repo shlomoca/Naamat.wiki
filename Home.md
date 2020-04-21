@@ -1,4 +1,6 @@
-Welcome to the Naamat wiki!
+![](https://naamat.org.il/wp-content/uploads/2017/06/logoNEW.png)
+
+# Welcome to the Naamat wiki!
 
 Na'amat  
 
