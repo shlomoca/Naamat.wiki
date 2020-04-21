@@ -1,4 +1,4 @@
-Welcome to the Na'amat wiki!
+Welcome to the Naamat wiki!
 
 Na'amat  
 
