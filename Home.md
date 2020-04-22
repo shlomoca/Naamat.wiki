@@ -45,6 +45,6 @@ They also provide social services for women and their families:
 ***
 Next year Na'amat will celebrate their 100th anniversary. As part of the celebrations, the organization is building a visitors center for Na'amat volunteers, students, soldiers and general visitors. 
 As part of establishing the visitors center, Na'amat contacted Azrieli Collage of Engineering and requested help developing a user-friendly website which will allow visitors to become acquainted with the work of the organization and the dedicated women that founded it.
-Azrieli Collage has approached our group to develop the website and initiate the project. We gladly took it upon ourselves to make it happen. 
+Azrieli Collage has approached our team to develop the website and initiate the project. We gladly took it upon ourselves to make it happen. 
 We are going to build a search engine that will connect to a website which will allow users to search for the various personalities that have shaped the history of Na'amat. The website will be accessible on computers and tablets which will be available at the visitors center. 
 
