@@ -29,3 +29,5 @@ The goal of the design page is:
 | 3 	| Add new entry      	| This use case describes the option to add new                 	|
 | 4 	| Add manager        	| This use case describes the option to add new manager <br>    	|
 | 5 	| Feedback           	| This use case allow write feedback to management              	|
+
+# 2. Architecture Diagrams
