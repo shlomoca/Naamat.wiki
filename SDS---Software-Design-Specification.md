@@ -32,3 +32,6 @@ The goal of the design page is:
 
 # 2. Architecture Diagrams
 ![](https://i.imgur.com/D5qaNNK.jpg)
+
+# 3. Class Diagrams
+![](https://i.imgur.com/EoCz9MR.jpg)
