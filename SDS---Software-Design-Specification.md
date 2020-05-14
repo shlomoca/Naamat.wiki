@@ -31,7 +31,7 @@ The goal of the design page is:
 | 5 	| Feedback           	| This use case allow write feedback to management              	|
 
 # 2. Architecture Diagram
-![](https://i.imgur.com/D5qaNNK.jpg)
+![](https://i.imgur.com/mIS0g3r.jpg)
 
 # 3. Class Diagram
 ![](https://i.imgur.com/EoCz9MR.jpg)
