@@ -35,5 +35,6 @@ The goal of the design page is:
 
 # 3. Class Diagram
 ![](https://i.imgur.com/EoCz9MR.jpg)
+
 # 4. ER Diagram
-![](https://i.imgur.com/agU3l8P.jpg)
+![](https://i.imgur.com/t34n2c5.jpg)
