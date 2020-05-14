@@ -30,8 +30,10 @@ The goal of the design page is:
 | 4 	| Add manager        	| This use case describes the option to add new manager <br>    	|
 | 5 	| Feedback           	| This use case allow write feedback to management              	|
 
-# 2. Architecture Diagrams
+# 2. Architecture Diagram
 ![](https://i.imgur.com/D5qaNNK.jpg)
 
-# 3. Class Diagrams
+# 3. Class Diagram
 ![](https://i.imgur.com/EoCz9MR.jpg)
+# 4. ER Diagram
+![](https://i.imgur.com/agU3l8P.jpg)
